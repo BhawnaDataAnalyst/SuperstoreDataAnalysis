@@ -9,7 +9,7 @@ The objective is to identify where the business makes and loses money, understan
 ## 📊 Dashboard
 
 <!-- Add your dashboard screenshot here -->
-![Superstore Dashboard](screenshots/dashboard.png)
+![Superstore Sales Dashboard](./dashboard.png)
 
 ---
 
@@ -313,6 +313,7 @@ This query compares monthly sales with the corresponding month in the previous y
 superstore-sql-excel-analysis/
 │
 ├── README.md
+├── dashboard.png
 │
 ├── data/
 │   └── superstore.csv
@@ -322,11 +323,8 @@ superstore-sql-excel-analysis/
 │   ├── 02_data_cleaning.sql
 │   └── 03_analysis_queries.sql
 │
-├── excel/
-│   └── Superstore_Dashboard.xlsx
-│
-└── screenshots/
-    └── dashboard.png
+└── excel/
+    └── Superstore_Dashboard.xlsx
 ```
 
 ---
