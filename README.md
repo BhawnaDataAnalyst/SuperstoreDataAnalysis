@@ -9,7 +9,7 @@ The objective is to identify where the business makes and loses money, understan
 ## 📊 Dashboard
 
 <!-- Add your dashboard screenshot here -->
-![Superstore Sales Dashboard](./dashboard.png)
+![Superstore Sales Dashboard](.Superstore_Dashboard.png)
 
 ---
 
