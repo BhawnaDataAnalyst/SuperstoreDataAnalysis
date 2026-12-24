@@ -313,7 +313,7 @@ This query compares monthly sales with the corresponding month in the previous y
 superstore-sql-excel-analysis/
 │
 ├── README.md
-├── dashboard.png
+├── Superstore_Dashboard.png
 │
 ├── data/
 │   └── superstore.csv
